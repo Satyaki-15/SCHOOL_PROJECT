@@ -30,7 +30,9 @@ while opr != "quit":
     else:
         print("Invalid Operation")
 
-    opr = input("What is the operation you want to do?\n\t add, sub, mul, div or (quit to exit and his to show the history) ?\n").strip().lower()
+    opr = input("What is the operation you want to do?\n\t add, sub, mul, div"
+    "or (quit to exit and his to show the history) ?\n"
+               ).strip().lower()
 
     if opr == "his":
         for entry in history:
